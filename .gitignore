@@ -1,0 +1,20 @@
+# Local secrets (templates remain versioned)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies, generated analysis and test output
+node_modules/
+coverage/
+.scannerwork/
+npm-debug.log*
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# Development supervisor and frontend outputs
+.warebet-dev.lock
+dist/
+test-results/
+playwright-report/

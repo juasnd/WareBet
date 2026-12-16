@@ -147,7 +147,7 @@ describe('Detalle apuestas - Validacion y verificacion', () => {
       });
  
     expect(response.statusCode).toBe(400);
-    expect(response.body.error).toMatch(/invalidos/i);
+    expect(response.body.error).toMatch(/inválidos/i);
     expect(client.query).toHaveBeenCalledWith('ROLLBACK');
   });
  
@@ -179,7 +179,7 @@ describe('Detalle apuestas - Validacion y verificacion', () => {
       });
  
     expect(response.statusCode).toBe(400);
-    expect(response.body.error).toMatch(/invalidos/i);
+    expect(response.body.error).toMatch(/inválidos/i);
     expect(client.query).toHaveBeenCalledWith('ROLLBACK');
   });
  
@@ -247,7 +247,7 @@ describe('Detalle apuestas - Validacion y verificacion', () => {
       .set('Authorization', 'Bearer token-pruebas');
  
     expect(response.statusCode).toBe(400);
-    expect(response.body.error).toMatch(/conservar una seleccion simple/i);
+    expect(response.body.error).toMatch(/conservar una selección simple/i);
     expect(client.query).toHaveBeenCalledWith('ROLLBACK');
   });
  
@@ -337,8 +337,3 @@ describe('Detalle apuestas - Validacion y verificacion', () => {
     expect(consultoDetalles).toBe(false);
   });
 });
-
-
-//npx jest tests/detalle_apuestas.validacion.test.js --runInBand
-//npx jest --coverage
-//--verbose

@@ -1,4 +1,4 @@
-require('dotenv').config();
+require('./config/env');
 if (!process.env.DATABASE_URL || !process.env.JWT_SECRET) {
   console.error('Falta DATABASE_URL o JWT_SECRET en la configuración.');
   process.exit(1);

@@ -127,52 +127,52 @@ Las capturas se conservan en `evidencias_responsable2_eventos_deportivos`, desde
 
 Rama `responsable2-eventos`, árbol de trabajo inicialmente limpio y versiones de Node.js y npm.
 
-![Estado inicial del proyecto](../evidencias_responsable2_eventos_deportivos/01_estado_inicial.png)
+![Estado inicial del proyecto](../evidence/eventos-deportivos/01_estado_inicial.png)
 
 ### 02. Instalación de Jest, Supertest y ESLint
 
 Instalación de Jest, Supertest y ESLint como dependencias de desarrollo, siguiendo la instrucción de clase.
 
-![Instalación de Jest, Supertest y ESLint](../evidencias_responsable2_eventos_deportivos/02_instalacion_jest_supertest_eslint.png)
+![Instalación de Jest, Supertest y ESLint](../evidence/eventos-deportivos/02_instalacion_jest_supertest_eslint.png)
 
 ### 03. Resultados iniciales de Jest y Supertest
 
 Línea base funcional después de ajustar las comparaciones SQL: 25 pruebas aprobadas y 5 fallidas. El detalle visible muestra la creación con cuota inválida devolviendo `201` en lugar de `400`.
 
-![Resultados iniciales de Jest y Supertest](../evidencias_responsable2_eventos_deportivos/03_jest_resultados_iniciales.png)
+![Resultados iniciales de Jest y Supertest](../evidence/eventos-deportivos/03_jest_resultados_iniciales.png)
 
 ### 04. Errores iniciales de ESLint
 
 Revisión inicial de ESLint: 47 errores, 0 advertencias y 47 errores potencialmente corregibles con `--fix`.
 
-![Errores iniciales de ESLint](../evidencias_responsable2_eventos_deportivos/04_eslint_errores_iniciales.png)
+![Errores iniciales de ESLint](../evidence/eventos-deportivos/04_eslint_errores_iniciales.png)
 
 ### 05. Corrección automática de ESLint
 
 Ejecución de las correcciones automáticas de ESLint y revisión posterior sin mensajes de hallazgos. Esta etapa corrige estilo; los defectos funcionales se resolvieron después.
 
-![Corrección automática de ESLint](../evidencias_responsable2_eventos_deportivos/05_eslint_correccion_automatica.png)
+![Corrección automática de ESLint](../evidence/eventos-deportivos/05_eslint_correccion_automatica.png)
 
 ### 06. Jest y Supertest: 30 pruebas aprobadas
 
 Ejecución de Jest y Supertest después de corregir las validaciones: 30 pruebas aprobadas de 30.
 
-![Jest y Supertest: 30 pruebas aprobadas](../evidencias_responsable2_eventos_deportivos/06_jest_supertest_30_pruebas_aprobadas.png)
+![Jest y Supertest: 30 pruebas aprobadas](../evidence/eventos-deportivos/06_jest_supertest_30_pruebas_aprobadas.png)
 
 ### 07. Verificación final de ESLint
 
 Revisión final de ESLint después de las correcciones funcionales, sin errores ni advertencias reportados.
 
-![Verificación final de ESLint](../evidencias_responsable2_eventos_deportivos/07_eslint_verificacion_final.png)
+![Verificación final de ESLint](../evidence/eventos-deportivos/07_eslint_verificacion_final.png)
 
 ### 08. Pruebas originales aprobadas
 
 Ejecución de las pruebas originales: 2 aprobadas y 0 fallidas.
 
-![Pruebas originales aprobadas](../evidencias_responsable2_eventos_deportivos/08_pruebas_originales_aprobadas.png)
+![Pruebas originales aprobadas](../evidence/eventos-deportivos/08_pruebas_originales_aprobadas.png)
 
 ### 09. Resultado final de SonarQube
 
 Resumen del análisis posterior de SonarQube suministrado por el responsable: 0 incidencias abiertas en las tres categorías visibles y 0 hotspots. La cobertura sigue mostrando 0.0 %.
 
-![Resultado final de SonarQube](../evidencias_responsable2_eventos_deportivos/09_sonarqube_resultado_final.png)
+![Resultado final de SonarQube](../evidence/eventos-deportivos/09_sonarqube_resultado_final.png)

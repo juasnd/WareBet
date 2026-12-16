@@ -1,0 +1,731 @@
+{
+  "date": "2026-12-13",
+  "git_status": "?? .agents/\n?? docs/\n?? skills-lock.json\n",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 31278,
+      "sha256": "bed2b0f3d855e0db09c657efbc2568a548a18e83b6cb4d32c08bb4b28e398d0f"
+    },
+    {
+      "path": "skills-lock.json",
+      "bytes": 985,
+      "sha256": "de52bf845bc8e319363355827403d8ae2a042b0843b0d44477b6799f50823e63"
+    },
+    {
+      "path": ".scannerwork/.sonar_lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": ".scannerwork/report-task.txt",
+      "bytes": 271,
+      "sha256": "348b5d10aec966a21ff27cd2ca99d0cef31148e47eaf266fdf1ec699d3fbfee7"
+    },
+    {
+      "path": "backend/.env.example",
+      "bytes": 206,
+      "sha256": "364604835bb2e28d7d5152abdb2c7e8e86336d4922d554ca2e56b36e4c1a7385"
+    },
+    {
+      "path": "backend/.gitignore",
+      "bytes": 48,
+      "sha256": "687eee19badd53216d5d9fcc820485d96821135a348457f8198478ac997e6b6f"
+    },
+    {
+      "path": "backend/eslint.responsable2.config.cjs",
+      "bytes": 894,
+      "sha256": "a96d963a8cb5fcd6f3fbe1b48e3930d96e9fc027731edd0604d98b1719b3ac6e"
+    },
+    {
+      "path": "backend/eslint.responsable3.config.cjs",
+      "bytes": 1146,
+      "sha256": "a63d9bd868fb168f26934dd8cf8b3c2af2f51c9b614af3def8b5317005ec5901"
+    },
+    {
+      "path": "backend/package-lock.json",
+      "bytes": 261910,
+      "sha256": "09e609dd650769a661edcfa97ea27050773662310097b4be0c8b2a550b2c611a"
+    },
+    {
+      "path": "backend/package.json",
+      "bytes": 2470,
+      "sha256": "02315059d0c48bb4ef0fa3343632b75b7240ba40c51adc670867a6fa9f02a88e"
+    },
+    {
+      "path": "backend/postman_collection.json",
+      "bytes": 2556,
+      "sha256": "51cb88fab594a999e83cb465e9c2ecf0eda8ec801c3f8b57179066ddc2fc9a4c"
+    },
+    {
+      "path": "backend/README.md",
+      "bytes": 2891,
+      "sha256": "fdd8b00ed1ef3378afee0f27a73e3e9ed0b3bd12fdc2b3decf75a66163d10c41"
+    },
+    {
+      "path": "correccion de errores/INFORME_ERRORES_TABLA_DETALLE_APUESTAS.md",
+      "bytes": 8001,
+      "sha256": "189e63babfdc7b5f69754f1dd9a7f9bf72a129d4fdfd880ef33b3152f52c44f6"
+    },
+    {
+      "path": "correccion de errores/INFORME_ERRORES_TABLA_EVENTOS_DEPORTIVOS.md",
+      "bytes": 14255,
+      "sha256": "160d860d0d97d3030861b493065b02acc737911f9df13105197792462ac51c2a"
+    },
+    {
+      "path": "correccion de errores/INFORME_ERRORES_TABLA_USUARIOS.md",
+      "bytes": 6121,
+      "sha256": "914627990f7f7a8804dae5a9773429235206d9675194f0290d957a2cad9e4a06"
+    },
+    {
+      "path": "documentacion/APIS_POR_TABLA_Y_RESPONSABLE.md",
+      "bytes": 11451,
+      "sha256": "bd8a6b75baf2c60006ef6ef280db6131720537c76cc2e48add1b92eb946c0c68"
+    },
+    {
+      "path": "documentacion/Informe_SonarQube.md",
+      "bytes": 5668,
+      "sha256": "a05e9d6854fce2efada54ca92f0e4535124fd9336a405b8710084889d2abd47c"
+    },
+    {
+      "path": "documentacion/README.md",
+      "bytes": 628,
+      "sha256": "eafe063e72ad508b16fdf77c7bc97e4f6b4a7cc7721c44c9c983079378840751"
+    },
+    {
+      "path": "evidencias_responsable2_eventos_deportivos/01_estado_inicial.png",
+      "bytes": 515400,
+      "sha256": "ac5703bbc76e44bb84018a44203088776d2a3208657155b2cda50c642d73b8a0"
+    },
+    {
+      "path": "evidencias_responsable2_eventos_deportivos/02_instalacion_jest_supertest_eslint.png",
+      "bytes": 536854,
+      "sha256": "bb38f636109ac2ca51c366a9f5740694d609c483e83155c16a05d1e8bd23ee04"
+    },
+    {
+      "path": "evidencias_responsable2_eventos_deportivos/03_jest_resultados_iniciales.png",
+      "bytes": 522277,
+      "sha256": "b759355ed05c25da7f3350ffadf9445d83a6d0556a3852ef3f57ad167fd24162"
+    },
+    {
+      "path": "evidencias_responsable2_eventos_deportivos/04_eslint_errores_iniciales.png",
+      "bytes": 551650,
+      "sha256": "e4506c9ec2482985f0035058f873b2f8b729da41dbcb755ec6a71217976b0e2d"
+    },
+    {
+      "path": "evidencias_responsable2_eventos_deportivos/05_eslint_correccion_automatica.png",
+      "bytes": 513197,
+      "sha256": "41213560ce4ed97dbf28b9a4e5fd83dd14ca13c72ca05d7261e35543958f5f0a"
+    },
+    {
+      "path": "evidencias_responsable2_eventos_deportivos/06_jest_supertest_30_pruebas_aprobadas.png",
+      "bytes": 495891,
+      "sha256": "c4b95fb01ff946464ab1f33b773409c16525606c85bb369530e86edfa2a9eb77"
+    },
+    {
+      "path": "evidencias_responsable2_eventos_deportivos/07_eslint_verificacion_final.png",
+      "bytes": 423426,
+      "sha256": "9efcd5ad598402834f41951da62ecbd35299de5fdba7ee38d60c2661f587367a"
+    },
+    {
+      "path": "evidencias_responsable2_eventos_deportivos/08_pruebas_originales_aprobadas.png",
+      "bytes": 474326,
+      "sha256": "f57af23cc4dca2ff9577fb635d89de5b8d7465f7178ac57ae541551978a3bd36"
+    },
+    {
+      "path": "evidencias_responsable2_eventos_deportivos/09_sonarqube_resultado_final.png",
+      "bytes": 211267,
+      "sha256": "02a6994ea9758d4c16ba85a69867cf78083705715e5b85227dbe943e141bab83"
+    },
+    {
+      "path": "informe sobre errores/INFORME_SONARQUBE_WAREBET.md",
+      "bytes": 21847,
+      "sha256": "df6209ebbaa5d8fc24be11bd8fc2e14538a7e77bf3b2f64a8f420cdee1ba2a2e"
+    },
+    {
+      "path": "sonarqube errores encontrados/ErroresCorregidos.png",
+      "bytes": 95945,
+      "sha256": "b74da54239e5b8b7607302d01c3568c258a8437751053459c6f5e1315cf3137c"
+    },
+    {
+      "path": "sonarqube errores encontrados/Errores_antes_4.png",
+      "bytes": 48055,
+      "sha256": "e29f8a31f3ccb9c4d20e4d5577797e9cb60c3398f2993df6970f5b97c80ff2b0"
+    },
+    {
+      "path": "sonarqube errores encontrados/Errores_Obtenidos.png",
+      "bytes": 15452,
+      "sha256": "54808845d1236583ac6f4733c55456b31d8c15d2346b4f7df394d6ebce682d3f"
+    },
+    {
+      "path": "sonarqube errores encontrados/Primer_Analisis.png",
+      "bytes": 98013,
+      "sha256": "4e715bfbb160e72d07595b8a836a6a978a41e75e2a0fe9189c9124788021c987"
+    },
+    {
+      "path": "docs/architecture/PROJECT_AUDIT.md",
+      "bytes": 20527,
+      "sha256": "5f2d1e3c86bd90ae67f244e5ff7221bf26075bb78639cfae445923b2de8a9ed7"
+    },
+    {
+      "path": "backend/.scannerwork/.sonar_lock",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/.scannerwork/report-task.txt",
+      "bytes": 272,
+      "sha256": "64a7a58e9f8c126ea83ffd895cedee84062bae0b8c6748b77d4b307e8e897bb5"
+    },
+    {
+      "path": "backend/Informe sobre validacion y verficiacion/INFORME_VALIDACION_Y_VERIFICACION_APUESTAS.md",
+      "bytes": 17334,
+      "sha256": "e00b603a9342d4df343ab1c6700928fbd62c8fcd179f9c9d983c81be476347f4"
+    },
+    {
+      "path": "backend/scripts/create-admin.js",
+      "bytes": 688,
+      "sha256": "cdb5f58c260ad66cc359a61ec394c9dad54d9d323e7455d0e0651bffe563a5a9"
+    },
+    {
+      "path": "backend/src/app.js",
+      "bytes": 9633,
+      "sha256": "c8e76535385bb1abcdf81f4c3725da38805dee6e379df8a75fe7f90228021a6e"
+    },
+    {
+      "path": "backend/src/server.js",
+      "bytes": 1049,
+      "sha256": "15876496e120932a8e346c9c1e97c7efa0240872370bbdd5e57a41e031fced11"
+    },
+    {
+      "path": "backend/tests/apuestas.responsable3.test.js",
+      "bytes": 44887,
+      "sha256": "8c6bb42cfebd4e50c1ffe3357b6059a9d8ff05e02b13f161484b84b03f302e6f"
+    },
+    {
+      "path": "backend/tests/detalle_apuestas.validacion.test.js",
+      "bytes": 10743,
+      "sha256": "c9cb49abb7c0b0d3724f273d6ac3e3458412b279a4a3fc6330a70d2d83dd614a"
+    },
+    {
+      "path": "backend/tests/eventos_deportivos.responsable2.test.js",
+      "bytes": 12593,
+      "sha256": "16796754abf334950f398324883645f17d71217409080feda333021286966ea5"
+    },
+    {
+      "path": "backend/tests/unit.test.js",
+      "bytes": 572,
+      "sha256": "9bd3a05ec042bfd1c17eeb179b2ff16c73bcbe199363e2f6330b6169d28ba45a"
+    },
+    {
+      "path": "backend/tests/usuarios_validacion.test.js",
+      "bytes": 12263,
+      "sha256": "3045e38139c372a300621edca7a7de1db4c89266b725aa1cc7494625013eab87"
+    },
+    {
+      "path": "backend/src/config/db.js",
+      "bytes": 1040,
+      "sha256": "5a55fe3111dfdc2482961933af6e30c443e89e3401888a495d571237163a7a7d"
+    },
+    {
+      "path": "backend/src/config/permissions.js",
+      "bytes": 587,
+      "sha256": "3348262b8ee87386e40ad7fd6e7d36894c25eca5665648bbeb9eba19eef80073"
+    },
+    {
+      "path": "backend/src/controllers/authController.js",
+      "bytes": 2446,
+      "sha256": "0dfa18415ccc2a83aa5f01b397d1be04ec5725353cf659e8e00272fc32c86548"
+    },
+    {
+      "path": "backend/src/middlewares/auth.js",
+      "bytes": 704,
+      "sha256": "a1d14d9d3c59a86c6cacfa776dc9a4376c9c6339b36d9257a7035572ea9b6a7d"
+    },
+    {
+      "path": "backend/src/middlewares/errors.js",
+      "bytes": 713,
+      "sha256": "dcfba049c634ce4b4835234b5d9d6043107262f823b9c7c9ec758b489cfda8c9"
+    },
+    {
+      "path": "backend/src/repositories/crudRepository.js",
+      "bytes": 1568,
+      "sha256": "79118cbdcb1354b1d0cbebe532c17d9463c1478df20da16d2ffd60556c3530fa"
+    },
+    {
+      "path": "backend/src/services/bettingService.js",
+      "bytes": 14504,
+      "sha256": "6d92553dca6013789c59a83adb221873a24fd87db3614e7412166da55f092584"
+    },
+    {
+      "path": "backend/src/utils/sql.js",
+      "bytes": 1016,
+      "sha256": "65e738d3f0f5707fabf5267a014510a49e5f07d3cfda36311e2204801f74ebb6"
+    },
+    {
+      "path": ".agents/skills/frontend-design/LICENSE.txt",
+      "bytes": 10351,
+      "sha256": "eb3d7b5485466acbd81f2b496f595ab637d2792e268206b27d99e793bdb67549"
+    },
+    {
+      "path": ".agents/skills/frontend-design/SKILL.md",
+      "bytes": 9461,
+      "sha256": "b8009ae690dfa69edc7f08bb8715f32db8817112cfa4388741dbaf876c237df8"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/SKILL.md",
+      "bytes": 18898,
+      "sha256": "409044746849293d67f8d32d8bc1ff2092a1b906c5a683d176ca78db042e4da5"
+    },
+    {
+      "path": ".agents/skills/web-design-guidelines/SKILL.md",
+      "bytes": 2077,
+      "sha256": "360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070"
+    },
+    {
+      "path": ".agents/skills/web-design-guidelines/references/command.md",
+      "bytes": 8055,
+      "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/app-interface.csv",
+      "bytes": 11079,
+      "sha256": "f502a372b25ebd186dc850a77462b1a7c0a95c02595122cd6d55a629739073af"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/catalog-summary.json",
+      "bytes": 2470,
+      "sha256": "50628e0361b3242a1cec813bf04da37fee4feadc4a89ec965e8641157c8b5c2b"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/charts.csv",
+      "bytes": 23708,
+      "sha256": "9b14c3be5133025cf234423ef1ae9a75deb91d8bb5d6723b4464eb3db3563112"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/colors.csv",
+      "bytes": 38683,
+      "sha256": "eba57c51c5d45169c47b9703c6943df7a4643210ddaf1c5e669592ecdba661c5"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/data-provenance.json",
+      "bytes": 49440,
+      "sha256": "13d7e5145196210b659c49accaba05bbd8f2a3ffb6a88b088d5f82f1563b0b26"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/google-font-licenses.json",
+      "bytes": 453312,
+      "sha256": "7c35e410dd8b5853ca86c3e0e3d3cfb73db1ffa3d9a2fa688c182bc44cd9a8d7"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/google-fonts.csv",
+      "bytes": 749176,
+      "sha256": "d03194d2c35a2cdc4c6846ddde9beb54fdd1f81a3ddc80fead3c0ba2842b75fb"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/icons.csv",
+      "bytes": 58051,
+      "sha256": "272ccf0eb60e50ba7af55de3ef5c195d92e1862d411b6cb80d81dec4fe56deee"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/landing.csv",
+      "bytes": 25484,
+      "sha256": "9efd4568de12dc9e9e4c5b7c1743f3643243232d2dbb9257d30d88613d4bb8fc"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/motion.csv",
+      "bytes": 22327,
+      "sha256": "6853174626d2db180da722f65ca9f5775039204f2f9d350d4a02d88c320ae9ee"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+      "bytes": 856515,
+      "sha256": "81c37fb3583eb43a91e93f1a62c4da3b4ff089624c06bfe53950b8205b54974d"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/products.csv",
+      "bytes": 78577,
+      "sha256": "81768cc90edccbdd8ba023ad72cdc989a55d30ff606c93ded4e3b1cee03209d3"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/react-performance.csv",
+      "bytes": 15125,
+      "sha256": "4dc9b897a2150a8f30b4ad18f67ebc62074d1706bde9849c189b7f511fb821d2"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/styles.csv",
+      "bytes": 153048,
+      "sha256": "f2e296bf0cf69de76df99435b8eb72ee9710abdec989a1f5b2bcece5e2911302"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/typography.csv",
+      "bytes": 50072,
+      "sha256": "5c32783790714baaa0f870131aacff021b865495008ed8ab65e7ddf894862581"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/ui-reasoning.csv",
+      "bytes": 79174,
+      "sha256": "68db2d3fd8e127b829b95a24f7551ea42ca6f4a25ddb1db41f77fe66bfdc2fb7"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/ux-guidelines.csv",
+      "bytes": 42071,
+      "sha256": "8358effcdb53cf013503e444d4355d4bc155f6b7b20d7bbbe7296114f96edca3"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/references/pro-rules.md",
+      "bytes": 11375,
+      "sha256": "4a49dab0a263fc32bf89fdf398d80605cd0ec9f784907dfe1ec04a56428b3a85"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/references/quick-reference.md",
+      "bytes": 28248,
+      "sha256": "e755ec32a567d94a86ac687fccbacaf3ebe69b7d9590671f67356e72a9f75fa5"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/core.py",
+      "bytes": 53524,
+      "sha256": "e76c00fe94fc9985375188a1166156245a4fe74b14c0584a03bbd3f99eccc3d3"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/design_system.py",
+      "bytes": 98210,
+      "sha256": "b2064177016cc0e573de5e7072f6dec30003297caa247e8127089dd1b1f6689b"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/preview.py",
+      "bytes": 21170,
+      "sha256": "3ead453127d24af81504fd73227d56c0e7446a7525082ccd1f5068a5a814ba12"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/reasoning_contract.py",
+      "bytes": 5947,
+      "sha256": "094c8d35e7e69b243f57c4be5d61096634f8e2144fa03afd2b18c5f97de1cffb"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/search.py",
+      "bytes": 16909,
+      "sha256": "a2a4f6401f68a2652a3d0e01b04c46d433e6b02bd68c28a1156a67201c2a3666"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/validate_data.py",
+      "bytes": 53786,
+      "sha256": "cb692f782404ed7ac64673f95433c9c5bcac9ae13acd0a9bba13df6274bd266d"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_ambient_motion.py",
+      "bytes": 5353,
+      "sha256": "19a427b87e54a855e50346eacde6b5278e87794794b41b173283c06482ac44d3"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py",
+      "bytes": 3621,
+      "sha256": "7110bdd299e3ecb5c014c2a0c9ee9548c3227724b7bcfadaa759501d13681652"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+      "bytes": 19820,
+      "sha256": "8f006f97be04669a8c08aec20fcea3c02f54d0e047cbffb4f962b78d1f66a3f4"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+      "bytes": 3025,
+      "sha256": "273e1843cf64e129b7ca964b36c44bf7bb364d83e30d0a14e9522c3980264ad6"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_chinese_script_locale.py",
+      "bytes": 4621,
+      "sha256": "ea4f3c2b418e07ccf4c63ebd5d1325e1eccb4e51a7636859f602ed46498278d9"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_cjk_search_aliases.py",
+      "bytes": 2705,
+      "sha256": "758be172acf2a25d57d8da75c9ccf354fc451cbe1ac63618eddff2e09fba0b1f"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_core.py",
+      "bytes": 18065,
+      "sha256": "3daa819c7cdc08d16705523dafa0c71c9447f93d98467107550a6e725315c3df"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+      "bytes": 9152,
+      "sha256": "c1e58089471d86667656c2453da49b4adcac1e81d6e84eaddcc4a39fde509ee8"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+      "bytes": 19934,
+      "sha256": "3c0bf09a1be6bb0999f39a9e36b43d4d2f7cbc0f0976f34fe9d14fac34a5168e"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_design_system_density.py",
+      "bytes": 4725,
+      "sha256": "98976c8cd209d556ed9c9c1f62056024939bc3ff4580625ca41ace7d4cae3457"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+      "bytes": 16673,
+      "sha256": "9e69b5efe5036029c56ddd3887b03e9286c75841e911a63552f4804529e6e902"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py",
+      "bytes": 12099,
+      "sha256": "48f3f9059934c582b9cbf0b9558d009ae842f98db86b80f25ac6157d590a25ad"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+      "bytes": 2322,
+      "sha256": "0f9efc89b66a360933f0e748bbb0ff1a1845f74249632a29b50964825dbe3c6c"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py",
+      "bytes": 13580,
+      "sha256": "18fcf0baa618a40e69a9e60b777fded627426860376718791c1864b2b625ed30"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_detect_page_type.py",
+      "bytes": 849,
+      "sha256": "eb2a48636e7b7f1e83fd9d81f4989c283f5bcef566018d714d079c51903eccdc"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_form_error_handling.py",
+      "bytes": 4137,
+      "sha256": "8f6a754eaaaa7fa8ce2c9c41ab25853ad082493b3c8bec96184059ae2a29665c"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_ime_composition.py",
+      "bytes": 4815,
+      "sha256": "f7ec5fc7b5817804cd434515c08d5bfbe51d3fe640f16abf6af758d7ac56cefd"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_map_guidance.py",
+      "bytes": 4013,
+      "sha256": "3ad5ff47f0b8894beaf986a7f1e6f45be7dc6dce729034df5bdf4e2af97030da"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_map_product_types.py",
+      "bytes": 2256,
+      "sha256": "aae32d4585f377603452ac802bfa54815e1f08422f694b0dd612840d71ed6aeb"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+      "bytes": 8554,
+      "sha256": "7fa718a4dc5472fdbe6767eb0fb08e660f9ddad8e27669cb9716e6e950b9857c"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+      "bytes": 8612,
+      "sha256": "b5aef6bbdefd7b72ca3d23f6331a13671cf40ecbe3fbb20cb735c201e78f8f5a"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py",
+      "bytes": 17167,
+      "sha256": "e2be6568122bbcd60dbcc8388a4b4c04f03afc38ccedfdab0656316d2749df47"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_search_cli_options.py",
+      "bytes": 6613,
+      "sha256": "1f5125a455af2f3211b6b903164218f7675405d838a848227ba112f45ae763a2"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py",
+      "bytes": 4387,
+      "sha256": "e9ddd562c16d577675707d9534a01b5237b6a4960a5fffa15c920d9a5b2858e2"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+      "bytes": 7600,
+      "sha256": "b8144b61b881408ce639601b06b22e300de81bf097e7c28a654236f7cad5188c"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py",
+      "bytes": 5994,
+      "sha256": "da649f4c3e7ca751b8b5c76495c411f9efd137b78f17ca6e4ad35d831a8326b7"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+      "bytes": 8479,
+      "sha256": "4ec543f358d9a325885795be3367809a302c42df9b68489f8ea8200941b41c00"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+      "bytes": 92792,
+      "sha256": "f1cab931dc0fe61c8e668fbf8b16ae0d3a7374fc9db3481b49624e42aa8a4097"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+      "bytes": 60022,
+      "sha256": "d28cc1c1a95e06501ab1cfb78577f491adaa0b56f20a83b96d721457205ef993"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+      "bytes": 6337,
+      "sha256": "bde62796d11ab5f6672087704cf2909650c4156d25a9bac820dd32a06707c740"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json",
+      "bytes": 1115,
+      "sha256": "503a0d00ebf5621b70a1035425701d7204f18998b8a983b8aaf53e69848fcc8c"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json",
+      "bytes": 1805,
+      "sha256": "b83a59f0374fbb771b37288cacca3b9525a1c6c435c8b51f34da4e8f7315eb11"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv",
+      "bytes": 483,
+      "sha256": "a897ec8bdccd93f416ec51797e7bd58ecb7009d0fb74b3bca615b1a073b50435"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json",
+      "bytes": 345,
+      "sha256": "12b4a4c05fdb56fa720a01bd83abc3da4a7dde2295998cab59d73a47b9428c10"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json",
+      "bytes": 104,
+      "sha256": "507032ab4482cc5079e427280e904ee89c9f255a0474ff7d32947cc0d75bc541"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv",
+      "bytes": 499,
+      "sha256": "e04ac4ef7d95a09276fec3311759206675609c1358300ea4e960214d6c1accfc"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json",
+      "bytes": 594,
+      "sha256": "d22fc37d9e2f7db33ee6284590b87adc6664a251748d9ff9a0f9f78eaee5de33"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json",
+      "bytes": 383,
+      "sha256": "186bfa5abdd5dd1f1629be711dcee8c95edb5c0bd3679c05ce84bd4e927bfde7"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+      "bytes": 91,
+      "sha256": "2818efb3acdcfb68632b483928458f500c470bb70b53461f426101bd95b0fa10"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+      "bytes": 86,
+      "sha256": "c46b8f1a61cbf9211d1b3b6ae6dfd781533e7bbd6c9808cc90fa89d72de4911e"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/angular.csv",
+      "bytes": 19914,
+      "sha256": "9fc11f2b1c9efe6aac4e0416f2a022389c1ee005551523fc6a776cd39494eb2c"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/astro.csv",
+      "bytes": 14645,
+      "sha256": "85ddebda566b2814a6088140d06af2b729d582d5df73ba5f954a9009e17b3a5d"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/avalonia.csv",
+      "bytes": 27384,
+      "sha256": "a7ea4a448bb26e50b8eb69f8c191ecb374aaa4ddea6b39deadf2ad5d482e71d9"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/flutter.csv",
+      "bytes": 14245,
+      "sha256": "be5422f81892515ea4646460a7a77c95a4e22db0d112b05d5885757fd5c16016"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+      "bytes": 16611,
+      "sha256": "4004df03af7cf4cdd635d7a2127f6da4f94f6718af6556bee6bc2a14e6093cb8"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/javafx.csv",
+      "bytes": 33653,
+      "sha256": "f1d83197228e5265f80a8cb9598c03c76d4280bfb2804aca6eef841f5972b449"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+      "bytes": 12368,
+      "sha256": "d00b2f99df45d000613d81cb7d2f0746246c039b5fe46b3d081d740034f2aa5a"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/laravel.csv",
+      "bytes": 20214,
+      "sha256": "2491ee000953ae99b929bcf9a3937672a8c4e0cc89d4737e12cb5fbe6d46d96d"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/nextjs.csv",
+      "bytes": 18749,
+      "sha256": "ece292708d2d4d41aaa6f339640f4ffc1adf5d052a7d633cc0201d5a79307c37"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+      "bytes": 32376,
+      "sha256": "9396a29e6563b0f179714a3d6b3e45cfe8488f36fbc96c9d7933e08179632b70"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+      "bytes": 23082,
+      "sha256": "ebe9bfe54cb1ee6e26c6776d72fa2290e7ba289d116afd6857e4d68a21475bb4"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/pyside6-qss.csv",
+      "bytes": 32281,
+      "sha256": "71599eef817b14410dfe8580d477943bb270f36fab0bddd8a71f3dde81e4ddf2"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/react-native.csv",
+      "bytes": 14101,
+      "sha256": "1f7c99ea422ecd84ba3b0df5920c25f315ca9f3a15cf862a9a7183ed50e9a5e9"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/react.csv",
+      "bytes": 21233,
+      "sha256": "6a4cb8e26393afe21f5a5ec171c6ed1c9438b46a5330923cc3d83bc99406cee6"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/shadcn.csv",
+      "bytes": 23253,
+      "sha256": "14d303b0adef425c388367e6825b92808cacbc0846e554889507c288b9e8e53d"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/svelte.csv",
+      "bytes": 15134,
+      "sha256": "59af6ab78a0550313489441fffe17d7317de5a819aa992b1e2dca73ecb0a82d6"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/swiftui.csv",
+      "bytes": 15374,
+      "sha256": "29b62817abfc03a0789180247ce98ac6fe00b7e54632c328c71af707e68d6915"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/threejs.csv",
+      "bytes": 46823,
+      "sha256": "d690c41d86d87747d6b7be6e6e8cd95432d31edb31f19497c0e56e8997b35cfc"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/uno.csv",
+      "bytes": 30151,
+      "sha256": "a52939b4c3c0fa604ab91d32216b7dba28fcd7b4b03a2e7f46b79749e3241228"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/uwp.csv",
+      "bytes": 24748,
+      "sha256": "ba334d0f2f478d73a7d80528b940f9e2f4ec6a8a7acafae92d69f0fb10837170"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/vue.csv",
+      "bytes": 12863,
+      "sha256": "bb492b870b5bc7abff86dfebe73adad36c811a10907709f6a2da19c388f4edbf"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/winui.csv",
+      "bytes": 27950,
+      "sha256": "0a2b7a991adc8f126a31a953b8ad211a8162889fcc4e66c1484328847b206849"
+    },
+    {
+      "path": ".agents/skills/ui-ux-pro-max/data/stacks/wpf.csv",
+      "bytes": 24215,
+      "sha256": "1b98ddc6354f7e3f05071679dae1c1f49dbda7639e48d5ceb2378e82cd3e2594"
+    }
+  ]
+}

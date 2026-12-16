@@ -1,8 +1,9 @@
-require('dotenv').config();
+require('./config/env');
 const express=require('express'),cors=require('cors'),helmet=require('helmet'),rateLimit=require('express-rate-limit');
 const {Server}=require('socket.io');const http=require('http');const auth=require('./middlewares/auth');const crud=require('./repositories/crudRepository');const {fields}=require('./utils/sql');const {pool,query,inspectSchema}=require('./config/db');const betting=require('./services/bettingService');const authC=require('./controllers/authController');const {notFound,errors}=require('./middlewares/errors');
 const app=express();const server=http.createServer(app);const io=new Server(server,{cors:{origin:process.env.CORS_ORIGIN||'*'}});app.set('io',io);
 app.use(helmet());app.use(cors({origin:process.env.CORS_ORIGIN==='*'?true:(process.env.CORS_ORIGIN||true)}));app.use(express.json({limit:'1mb'}));app.use(rateLimit({windowMs:15*60*1000,limit:300,standardHeaders:true,legacyHeaders:false}));
+app.use('/api/auth/recovery',require('./routes/passwordRecovery'));
 app.get('/api/health',async(req,res)=>{try{await query('SELECT NOW()');res.json({status:'ok',database:'connected'});}catch{res.status(503).json({status:'degraded',database:'disconnected'});}});
 app.get('/api/schema',auth.authenticate,auth.authorize('usuarios:read'),async(req,res,next)=>{try{res.json(await inspectSchema());}catch(e){next(e);}});
 app.post('/api/auth/register',(req,res,next)=>{if(!req.body.nombre||!req.body.correo||!req.body.clave||String(req.body.clave).length<8)return res.status(400).json({error:'Nombre, correo y contraseña de al menos 8 caracteres son obligatorios'});authC.register(req,res,next);});

@@ -1,0 +1,226 @@
+[
+  {
+    "source": "README.md",
+    "destination": "docs/quality/historical/README_ROOT_BEFORE_REORGANIZATION.md",
+    "sha256_before": "bed2b0f3d855e0db09c657efbc2568a548a18e83b6cb4d32c08bb4b28e398d0f",
+    "sha256_after_move": "bed2b0f3d855e0db09c657efbc2568a548a18e83b6cb4d32c08bb4b28e398d0f",
+    "sha256_final": "8afa3cc07cf51d79f199212d6541b15b05d1ec0089ae58e1f21f0a1cb619b5f0",
+    "markdown_links_adjusted": true
+  },
+  {
+    "source": "backend/README.md",
+    "destination": "docs/quality/historical/README_BACKEND_BEFORE_REORGANIZATION.md",
+    "sha256_before": "fdd8b00ed1ef3378afee0f27a73e3e9ed0b3bd12fdc2b3decf75a66163d10c41",
+    "sha256_after_move": "fdd8b00ed1ef3378afee0f27a73e3e9ed0b3bd12fdc2b3decf75a66163d10c41",
+    "sha256_final": "fdd8b00ed1ef3378afee0f27a73e3e9ed0b3bd12fdc2b3decf75a66163d10c41",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "documentacion/README.md",
+    "destination": "docs/quality/historical/README_DOCUMENTACION.md",
+    "sha256_before": "eafe063e72ad508b16fdf77c7bc97e4f6b4a7cc7721c44c9c983079378840751",
+    "sha256_after_move": "eafe063e72ad508b16fdf77c7bc97e4f6b4a7cc7721c44c9c983079378840751",
+    "sha256_final": "eafe063e72ad508b16fdf77c7bc97e4f6b4a7cc7721c44c9c983079378840751",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "documentacion/APIS_POR_TABLA_Y_RESPONSABLE.md",
+    "destination": "docs/api/APIS_POR_TABLA_Y_RESPONSABLE.md",
+    "sha256_before": "bd8a6b75baf2c60006ef6ef280db6131720537c76cc2e48add1b92eb946c0c68",
+    "sha256_after_move": "bd8a6b75baf2c60006ef6ef280db6131720537c76cc2e48add1b92eb946c0c68",
+    "sha256_final": "bd8a6b75baf2c60006ef6ef280db6131720537c76cc2e48add1b92eb946c0c68",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "documentacion/Informe_SonarQube.md",
+    "destination": "docs/quality/historical/Informe_SonarQube.md",
+    "sha256_before": "a05e9d6854fce2efada54ca92f0e4535124fd9336a405b8710084889d2abd47c",
+    "sha256_after_move": "a05e9d6854fce2efada54ca92f0e4535124fd9336a405b8710084889d2abd47c",
+    "sha256_final": "a05e9d6854fce2efada54ca92f0e4535124fd9336a405b8710084889d2abd47c",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "informe sobre errores/INFORME_SONARQUBE_WAREBET.md",
+    "destination": "docs/quality/historical/INFORME_SONARQUBE_WAREBET.md",
+    "sha256_before": "df6209ebbaa5d8fc24be11bd8fc2e14538a7e77bf3b2f64a8f420cdee1ba2a2e",
+    "sha256_after_move": "df6209ebbaa5d8fc24be11bd8fc2e14538a7e77bf3b2f64a8f420cdee1ba2a2e",
+    "sha256_final": "df6209ebbaa5d8fc24be11bd8fc2e14538a7e77bf3b2f64a8f420cdee1ba2a2e",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "backend/postman_collection.json",
+    "destination": "docs/api/postman_collection.json",
+    "sha256_before": "51cb88fab594a999e83cb465e9c2ecf0eda8ec801c3f8b57179066ddc2fc9a4c",
+    "sha256_after_move": "51cb88fab594a999e83cb465e9c2ecf0eda8ec801c3f8b57179066ddc2fc9a4c",
+    "sha256_final": "51cb88fab594a999e83cb465e9c2ecf0eda8ec801c3f8b57179066ddc2fc9a4c",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "correccion de errores/INFORME_ERRORES_TABLA_DETALLE_APUESTAS.md",
+    "destination": "docs/academic/INFORME_ERRORES_TABLA_DETALLE_APUESTAS.md",
+    "sha256_before": "189e63babfdc7b5f69754f1dd9a7f9bf72a129d4fdfd880ef33b3152f52c44f6",
+    "sha256_after_move": "189e63babfdc7b5f69754f1dd9a7f9bf72a129d4fdfd880ef33b3152f52c44f6",
+    "sha256_final": "189e63babfdc7b5f69754f1dd9a7f9bf72a129d4fdfd880ef33b3152f52c44f6",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "correccion de errores/INFORME_ERRORES_TABLA_EVENTOS_DEPORTIVOS.md",
+    "destination": "docs/academic/INFORME_ERRORES_TABLA_EVENTOS_DEPORTIVOS.md",
+    "sha256_before": "160d860d0d97d3030861b493065b02acc737911f9df13105197792462ac51c2a",
+    "sha256_after_move": "160d860d0d97d3030861b493065b02acc737911f9df13105197792462ac51c2a",
+    "sha256_final": "5b44acf61cdada8b022e7a402b71cfbb0994679f47f766c33a9eda344874f1ba",
+    "markdown_links_adjusted": true
+  },
+  {
+    "source": "correccion de errores/INFORME_ERRORES_TABLA_USUARIOS.md",
+    "destination": "docs/academic/INFORME_ERRORES_TABLA_USUARIOS.md",
+    "sha256_before": "914627990f7f7a8804dae5a9773429235206d9675194f0290d957a2cad9e4a06",
+    "sha256_after_move": "914627990f7f7a8804dae5a9773429235206d9675194f0290d957a2cad9e4a06",
+    "sha256_final": "914627990f7f7a8804dae5a9773429235206d9675194f0290d957a2cad9e4a06",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "backend/Informe sobre validacion y verficiacion/INFORME_VALIDACION_Y_VERIFICACION_APUESTAS.md",
+    "destination": "docs/academic/INFORME_VALIDACION_Y_VERIFICACION_APUESTAS.md",
+    "sha256_before": "e00b603a9342d4df343ab1c6700928fbd62c8fcd179f9c9d983c81be476347f4",
+    "sha256_after_move": "e00b603a9342d4df343ab1c6700928fbd62c8fcd179f9c9d983c81be476347f4",
+    "sha256_final": "e00b603a9342d4df343ab1c6700928fbd62c8fcd179f9c9d983c81be476347f4",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "evidencias_responsable2_eventos_deportivos/01_estado_inicial.png",
+    "destination": "docs/evidence/eventos-deportivos/01_estado_inicial.png",
+    "sha256_before": "ac5703bbc76e44bb84018a44203088776d2a3208657155b2cda50c642d73b8a0",
+    "sha256_after_move": "ac5703bbc76e44bb84018a44203088776d2a3208657155b2cda50c642d73b8a0",
+    "sha256_final": "ac5703bbc76e44bb84018a44203088776d2a3208657155b2cda50c642d73b8a0",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "evidencias_responsable2_eventos_deportivos/02_instalacion_jest_supertest_eslint.png",
+    "destination": "docs/evidence/eventos-deportivos/02_instalacion_jest_supertest_eslint.png",
+    "sha256_before": "bb38f636109ac2ca51c366a9f5740694d609c483e83155c16a05d1e8bd23ee04",
+    "sha256_after_move": "bb38f636109ac2ca51c366a9f5740694d609c483e83155c16a05d1e8bd23ee04",
+    "sha256_final": "bb38f636109ac2ca51c366a9f5740694d609c483e83155c16a05d1e8bd23ee04",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "evidencias_responsable2_eventos_deportivos/03_jest_resultados_iniciales.png",
+    "destination": "docs/evidence/eventos-deportivos/03_jest_resultados_iniciales.png",
+    "sha256_before": "b759355ed05c25da7f3350ffadf9445d83a6d0556a3852ef3f57ad167fd24162",
+    "sha256_after_move": "b759355ed05c25da7f3350ffadf9445d83a6d0556a3852ef3f57ad167fd24162",
+    "sha256_final": "b759355ed05c25da7f3350ffadf9445d83a6d0556a3852ef3f57ad167fd24162",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "evidencias_responsable2_eventos_deportivos/04_eslint_errores_iniciales.png",
+    "destination": "docs/evidence/eventos-deportivos/04_eslint_errores_iniciales.png",
+    "sha256_before": "e4506c9ec2482985f0035058f873b2f8b729da41dbcb755ec6a71217976b0e2d",
+    "sha256_after_move": "e4506c9ec2482985f0035058f873b2f8b729da41dbcb755ec6a71217976b0e2d",
+    "sha256_final": "e4506c9ec2482985f0035058f873b2f8b729da41dbcb755ec6a71217976b0e2d",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "evidencias_responsable2_eventos_deportivos/05_eslint_correccion_automatica.png",
+    "destination": "docs/evidence/eventos-deportivos/05_eslint_correccion_automatica.png",
+    "sha256_before": "41213560ce4ed97dbf28b9a4e5fd83dd14ca13c72ca05d7261e35543958f5f0a",
+    "sha256_after_move": "41213560ce4ed97dbf28b9a4e5fd83dd14ca13c72ca05d7261e35543958f5f0a",
+    "sha256_final": "41213560ce4ed97dbf28b9a4e5fd83dd14ca13c72ca05d7261e35543958f5f0a",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "evidencias_responsable2_eventos_deportivos/06_jest_supertest_30_pruebas_aprobadas.png",
+    "destination": "docs/evidence/eventos-deportivos/06_jest_supertest_30_pruebas_aprobadas.png",
+    "sha256_before": "c4b95fb01ff946464ab1f33b773409c16525606c85bb369530e86edfa2a9eb77",
+    "sha256_after_move": "c4b95fb01ff946464ab1f33b773409c16525606c85bb369530e86edfa2a9eb77",
+    "sha256_final": "c4b95fb01ff946464ab1f33b773409c16525606c85bb369530e86edfa2a9eb77",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "evidencias_responsable2_eventos_deportivos/07_eslint_verificacion_final.png",
+    "destination": "docs/evidence/eventos-deportivos/07_eslint_verificacion_final.png",
+    "sha256_before": "9efcd5ad598402834f41951da62ecbd35299de5fdba7ee38d60c2661f587367a",
+    "sha256_after_move": "9efcd5ad598402834f41951da62ecbd35299de5fdba7ee38d60c2661f587367a",
+    "sha256_final": "9efcd5ad598402834f41951da62ecbd35299de5fdba7ee38d60c2661f587367a",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "evidencias_responsable2_eventos_deportivos/08_pruebas_originales_aprobadas.png",
+    "destination": "docs/evidence/eventos-deportivos/08_pruebas_originales_aprobadas.png",
+    "sha256_before": "f57af23cc4dca2ff9577fb635d89de5b8d7465f7178ac57ae541551978a3bd36",
+    "sha256_after_move": "f57af23cc4dca2ff9577fb635d89de5b8d7465f7178ac57ae541551978a3bd36",
+    "sha256_final": "f57af23cc4dca2ff9577fb635d89de5b8d7465f7178ac57ae541551978a3bd36",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "evidencias_responsable2_eventos_deportivos/09_sonarqube_resultado_final.png",
+    "destination": "docs/evidence/eventos-deportivos/09_sonarqube_resultado_final.png",
+    "sha256_before": "02a6994ea9758d4c16ba85a69867cf78083705715e5b85227dbe943e141bab83",
+    "sha256_after_move": "02a6994ea9758d4c16ba85a69867cf78083705715e5b85227dbe943e141bab83",
+    "sha256_final": "02a6994ea9758d4c16ba85a69867cf78083705715e5b85227dbe943e141bab83",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "sonarqube errores encontrados/ErroresCorregidos.png",
+    "destination": "docs/evidence/sonarqube/ErroresCorregidos.png",
+    "sha256_before": "b74da54239e5b8b7607302d01c3568c258a8437751053459c6f5e1315cf3137c",
+    "sha256_after_move": "b74da54239e5b8b7607302d01c3568c258a8437751053459c6f5e1315cf3137c",
+    "sha256_final": "b74da54239e5b8b7607302d01c3568c258a8437751053459c6f5e1315cf3137c",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "sonarqube errores encontrados/Errores_antes_4.png",
+    "destination": "docs/evidence/sonarqube/Errores_antes_4.png",
+    "sha256_before": "e29f8a31f3ccb9c4d20e4d5577797e9cb60c3398f2993df6970f5b97c80ff2b0",
+    "sha256_after_move": "e29f8a31f3ccb9c4d20e4d5577797e9cb60c3398f2993df6970f5b97c80ff2b0",
+    "sha256_final": "e29f8a31f3ccb9c4d20e4d5577797e9cb60c3398f2993df6970f5b97c80ff2b0",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "sonarqube errores encontrados/Errores_Obtenidos.png",
+    "destination": "docs/evidence/sonarqube/Errores_Obtenidos.png",
+    "sha256_before": "54808845d1236583ac6f4733c55456b31d8c15d2346b4f7df394d6ebce682d3f",
+    "sha256_after_move": "54808845d1236583ac6f4733c55456b31d8c15d2346b4f7df394d6ebce682d3f",
+    "sha256_final": "54808845d1236583ac6f4733c55456b31d8c15d2346b4f7df394d6ebce682d3f",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "sonarqube errores encontrados/Primer_Analisis.png",
+    "destination": "docs/evidence/sonarqube/Primer_Analisis.png",
+    "sha256_before": "4e715bfbb160e72d07595b8a836a6a978a41e75e2a0fe9189c9124788021c987",
+    "sha256_after_move": "4e715bfbb160e72d07595b8a836a6a978a41e75e2a0fe9189c9124788021c987",
+    "sha256_final": "4e715bfbb160e72d07595b8a836a6a978a41e75e2a0fe9189c9124788021c987",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": ".scannerwork/.sonar_lock",
+    "destination": "docs/quality/historical/scanner-root/.sonar_lock",
+    "sha256_before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sha256_after_move": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sha256_final": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": ".scannerwork/report-task.txt",
+    "destination": "docs/quality/historical/scanner-root/report-task.txt",
+    "sha256_before": "348b5d10aec966a21ff27cd2ca99d0cef31148e47eaf266fdf1ec699d3fbfee7",
+    "sha256_after_move": "348b5d10aec966a21ff27cd2ca99d0cef31148e47eaf266fdf1ec699d3fbfee7",
+    "sha256_final": "348b5d10aec966a21ff27cd2ca99d0cef31148e47eaf266fdf1ec699d3fbfee7",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "backend/.scannerwork/.sonar_lock",
+    "destination": "docs/quality/historical/scanner-backend/.sonar_lock",
+    "sha256_before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sha256_after_move": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "sha256_final": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "markdown_links_adjusted": false
+  },
+  {
+    "source": "backend/.scannerwork/report-task.txt",
+    "destination": "docs/quality/historical/scanner-backend/report-task.txt",
+    "sha256_before": "64a7a58e9f8c126ea83ffd895cedee84062bae0b8c6748b77d4b307e8e897bb5",
+    "sha256_after_move": "64a7a58e9f8c126ea83ffd895cedee84062bae0b8c6748b77d4b307e8e897bb5",
+    "sha256_final": "64a7a58e9f8c126ea83ffd895cedee84062bae0b8c6748b77d4b307e8e897bb5",
+    "markdown_links_adjusted": false
+  }
+]
