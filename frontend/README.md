@@ -7,6 +7,9 @@ npm ci
 npm run dev
 npm run build
 npm run test:e2e
+npm run test:e2e:headed
+npm run test:e2e:ui
+npm run show-report
 ```
 
 Para ejecutar backend y frontend juntos, desde la raíz: `node server.js`.

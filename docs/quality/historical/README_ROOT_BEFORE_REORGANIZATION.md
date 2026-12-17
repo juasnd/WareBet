@@ -59,7 +59,6 @@ Para ello, el backend concentra las validaciones en los servicios de dominio y e
 | CRUD de usuarios, eventos, apuestas y detalles | Migraciones automáticas del esquema |
 | Autenticación, autorización y filtrado por propietario | Pruebas de integración automatizadas sobre PostgreSQL real aislado |
 | Reportes, estado de salud e inspección de esquema | Pruebas concluyentes de concurrencia o carga |
-| Notificaciones de cuotas con Socket.IO | Despliegue de un producto comercial |
 
 ## Características principales
 
@@ -82,7 +81,6 @@ Para ello, el backend concentra las validaciones en los servicios de dominio y e
 | Autenticación | `jsonwebtoken`, `bcryptjs` | JWT y hash de contraseñas |
 | Protección de API | `helmet`, CORS, `express-rate-limit` | Encabezados, orígenes y límites de solicitudes |
 | Validación | `express-validator` y validaciones de dominio | Control de datos de entrada |
-| Tiempo real | Socket.IO | Notificación de cambios de cuotas |
 | Pruebas | Jest, Supertest, `node:test` | Pruebas de servicios, rutas y utilidades |
 | Calidad | ESLint, SonarQube | Análisis estático y mantenibilidad |
 | Exploración de API | Postman | Ejecución manual de solicitudes |

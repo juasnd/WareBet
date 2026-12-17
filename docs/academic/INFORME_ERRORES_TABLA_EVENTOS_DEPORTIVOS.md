@@ -90,7 +90,7 @@ Como `app.js` y `bettingService.js` son compartidos, el arreglo automático tamb
 ## Hallazgos que se dejaron fuera
 
 - No se modificaron las reglas de saldos, cálculo de pagos, cantidades de selecciones ni propiedad de apuestas. Los cambios funcionales se limitaron a los marcadores del evento y las cuotas al crearlo.
-- La tabla de resultados de Jest no representa una cobertura exhaustiva del backend. No se probaron todas las combinaciones de permisos, notificaciones Socket.IO, liquidaciones con apuestas reales ni concurrencia.
+- La tabla de resultados de Jest no representa una cobertura exhaustiva del backend. No se probaron todas las combinaciones de permisos, liquidaciones con apuestas reales ni concurrencia.
 - PostgreSQL está simulado mediante `jest.mock('../src/config/db')`. Supertest ejecuta las rutas y el repositorio con consultas simuladas; no demuestra que los registros se hayan almacenado en Neon.
 - La función `jwt.verify` está simulada. Se comprueba el rechazo de solicitudes sin autenticación y los permisos de escritura del perfil APOSTADOR, pero no la firma, expiración ni interpretación completa del token real.
 - El resumen nuevo de SonarQube no permite identificar qué claves históricas se cerraron por este trabajo. Los conteos de informes anteriores corresponden a otros análisis y no se suman ni se atribuyen como correcciones propias.
