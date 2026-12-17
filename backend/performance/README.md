@@ -1,6 +1,6 @@
 # Laboratorio local de WareBet
 
-[Informe y evidencias](../../docs/testing/rendimiento/README.md) · [Plan JMeter](warebet.jmx) · [Esquema de prueba](fixture.sql)
+[Informe y evidencias](../../docs/evidence/integrante-2-estres/README.md) · [Plan JMeter](warebet.jmx) · [Esquema de prueba](fixture.sql)
 
 El programa arranca Express en `127.0.0.1:33082` y PostgreSQL en `127.0.0.1:55482`. Crea un directorio temporal y un clúster nuevo con contraseña aleatoria, autenticación SCRAM y escucha local. Se usa la base vacía `postgres` de ese clúster. No lee `backend/.env`. La API conserva su pool de diez conexiones, su límite de solicitudes y sus transacciones. Al terminar, detiene el servidor y elimina el clúster. No se necesita Docker.
 

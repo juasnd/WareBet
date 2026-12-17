@@ -79,7 +79,7 @@ npx playwright install chromium
 npm run test:e2e
 ```
 
-Las suites anteriores usan mocks para las escrituras. [Pruebas de rendimiento y concurrencia](backend/performance/README.md) incluye un laboratorio separado con JMeter y PostgreSQL temporal, sin usar Neon. Consulta el [informe de estrés](docs/testing/rendimiento/README.md), [QA frontend](docs/frontend/QA.md) y la [validación backend](docs/frontend/BACKEND_VALIDATION.md).
+Las suites anteriores usan mocks para las escrituras. [Pruebas de rendimiento y concurrencia](backend/performance/README.md) incluye un laboratorio separado con JMeter y PostgreSQL temporal, sin usar Neon. Consulta el [informe de estrés](docs/evidence/integrante-2-estres/README.md), [QA frontend](docs/frontend/QA.md) y la [validación backend](docs/frontend/BACKEND_VALIDATION.md).
 
 ## Documentación
 

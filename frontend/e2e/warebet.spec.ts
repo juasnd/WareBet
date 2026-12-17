@@ -58,7 +58,7 @@ test('inicio de sesión muestra error de credenciales', async ({ page }) => {
   await page.getByRole('button', { name: 'Iniciar sesión', exact: true }).click();
   await expect(page.getByRole('alert').first()).toBeVisible();
   await expect(page).toHaveURL(/\/login/);
-  await page.screenshot({ path: path.resolve('../docs/evidence/frontend/login-error.png'), fullPage: true });
+  await page.screenshot({ path: path.resolve('../docs/evidence/integrante-4-alertas/login-error.png'), fullPage: true });
 });
 
 test('protege las rutas sin sesión', async ({ page }) => {
@@ -66,14 +66,14 @@ test('protege las rutas sin sesión', async ({ page }) => {
   await page.goto('/eventos');
   await expect(page).toHaveURL(/\/login/);
   await expect(page.locator('input[type=email]')).toBeVisible();
-  await page.screenshot({ path: path.resolve('../docs/evidence/frontend/login-desktop.png'), fullPage: true });
+  await page.screenshot({ path: path.resolve('../docs/evidence/integrante-4-alertas/login-desktop.png'), fullPage: true });
 });
 
 test('dashboard de apostador carga sin excepciones y permite ir a eventos', async ({ page }) => {
   await session(page);
   await page.goto('/');
   await expect(page.getByRole('link', { name: 'Eventos deportivos', exact: true })).toBeVisible();
-  await page.screenshot({ path: path.resolve('../docs/evidence/frontend/dashboard-apostador.png'), fullPage: true });
+  await page.screenshot({ path: path.resolve('../docs/evidence/integrante-4-alertas/dashboard-apostador.png'), fullPage: true });
   await page.getByRole('link', { name: 'Eventos deportivos', exact: true }).click();
   await expect(page).toHaveURL(/\/eventos/);
 });
@@ -92,7 +92,7 @@ test('consulta eventos con sesión válida y conserva diseño de escritorio', as
   await expect(page.locator('.event-info').getByText(/Aurora FC/).first()).toBeVisible();
   await expect(page.locator('.event-info').getByText(/Atlético Norte/).first()).toBeVisible();
   await expect(page.locator('body')).not.toContainText('Endpoint no simulado');
-  await page.screenshot({ path: path.resolve('../docs/evidence/frontend/eventos-desktop.png'), fullPage: true });
+  await page.screenshot({ path: path.resolve('../docs/evidence/integrante-4-alertas/eventos-desktop.png'), fullPage: true });
 });
 
 test('selecciona y retira una cuota sin crear una apuesta', async ({ page }) => {
@@ -130,7 +130,7 @@ test('ADMIN consulta usuarios y reportes', async ({ page }) => {
   await expect(page.getByText('alex@example.test', { exact: true }).first()).toBeVisible();
   await page.goto('/reportes');
   await expect(page.getByRole('heading', { name: 'Reportes' })).toBeVisible();
-  await page.screenshot({ path: path.resolve('../docs/evidence/frontend/reportes-admin.png'), fullPage: true });
+  await page.screenshot({ path: path.resolve('../docs/evidence/integrante-4-alertas/reportes-admin.png'), fullPage: true });
 });
 
 test('ADMIN crea usuario y conserva el rol enviado al servidor', async ({ page }) => {
@@ -200,7 +200,7 @@ test('eventos se adaptan a móvil sin desbordamiento horizontal', async ({ page 
   await page.goto('/eventos');
   await expect(page.locator('.event-info').getByText(/Aurora FC/).first()).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBeTruthy();
-  await page.screenshot({ path: path.resolve('../docs/evidence/frontend/eventos-mobile.png'), fullPage: true });
+  await page.screenshot({ path: path.resolve('../docs/evidence/integrante-4-alertas/eventos-mobile.png'), fullPage: true });
 });
 
 test('lista vacía informa el estado y mantiene navegación utilizable', async ({ page }) => {
@@ -359,7 +359,7 @@ for (const width of [375, 768]) {
     await expect(usersHeading).toHaveCount(1);
     await expect(usersHeading).toBeVisible();
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBeTruthy();
-    await page.screenshot({ path: path.resolve(`../docs/evidence/frontend/usuarios-${width}.png`), fullPage: true });
+    await page.screenshot({ path: path.resolve(`../docs/evidence/integrante-4-alertas/usuarios-${width}.png`), fullPage: true });
   });
 }
 

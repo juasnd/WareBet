@@ -38,7 +38,7 @@ La configuración inicia Vite si no existe un servidor en `127.0.0.1:5173`. Pued
 - Vista móvil y tablet, navegación adaptable y ausencia de desbordamiento horizontal (375, 390 y 768 px).
 - Cierre de diálogo con Escape y restauración del foco al control que lo abrió.
 
-Las capturas se guardan en `docs/evidence/frontend/`. Muestran la interfaz real con datos simulados explícitos; no certifican una autenticación contra Neon ni funcionamiento transaccional real de PostgreSQL.
+Las capturas se guardan en `docs/evidence/integrante-4-alertas/`. Muestran la interfaz real con datos simulados explícitos; no certifican una autenticación contra Neon ni funcionamiento transaccional real de PostgreSQL.
 
 ## Límites
 
@@ -54,13 +54,13 @@ Revisión visual realizada sobre las capturas de login, dashboard, eventos y rep
 
 | Captura | Contexto |
 | --- | --- |
-| [Login](../evidence/frontend/login-desktop.png) | Sin sesión |
-| [Error de acceso](../evidence/frontend/login-error.png) | HTTP 401 simulado |
-| [Dashboard](../evidence/frontend/dashboard-apostador.png) | APOSTADOR |
-| [Eventos escritorio](../evidence/frontend/eventos-desktop.png) | Cuotas y cupón |
-| [Eventos móvil](../evidence/frontend/eventos-mobile.png) | 390 × 844 |
-| [Reportes](../evidence/frontend/reportes-admin.png) | ADMIN |
-| [Usuarios móvil](../evidence/frontend/usuarios-375.png) | 375 × 900 |
-| [Usuarios tablet](../evidence/frontend/usuarios-768.png) | 768 × 900 |
+| [Login](../evidence/integrante-4-alertas/login-desktop.png) | Sin sesión |
+| [Error de acceso](../evidence/integrante-4-alertas/login-error.png) | HTTP 401 simulado |
+| [Dashboard](../evidence/integrante-4-alertas/dashboard-apostador.png) | APOSTADOR |
+| [Eventos escritorio](../evidence/integrante-4-alertas/eventos-desktop.png) | Cuotas y cupón |
+| [Eventos móvil](../evidence/integrante-4-alertas/eventos-mobile.png) | 390 × 844 |
+| [Reportes](../evidence/integrante-4-alertas/reportes-admin.png) | ADMIN |
+| [Usuarios móvil](../evidence/integrante-4-alertas/usuarios-375.png) | 375 × 900 |
+| [Usuarios tablet](../evidence/integrante-4-alertas/usuarios-768.png) | 768 × 900 |
 
 Las escrituras de registro, usuario, evento, perfil, contraseña y apuestas fueron simuladas en memoria; no se utilizaron credenciales reales ni se enviaron operaciones de escritura al backend real.
