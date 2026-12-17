@@ -11,7 +11,63 @@ app.post('/api/auth/login',(req,res,next)=>authC.login(req,res,next));app.get('/
 app.patch('/api/auth/me',auth.authenticate,async(req,res,next)=>{try{const data=fields('usuarios',req.body,['id_usuario','correo','clave_hash','perfil','saldo_virtual','activo','opciones_menu','creado_en','actualizado_en']);if(data.nombre===undefined&&Object.keys(data).length===0)return res.status(400).json({error:'No hay campos de perfil permitidos'});data.actualizado_en=new Date();res.json(authC.safe(await crud.update('usuarios',req.user.id_usuario,data)));}catch(e){next(e);}});
 const descriptors={usuarios:{read:'usuarios:read',write:'usuarios:write',private:true},eventos:{read:'eventos:read',write:'eventos:write'},apuestas:{read:'apuestas:read',write:'apuestas:write',private:true},detalles:{read:'apuestas:read',write:'apuestas:write',private:true}};
 function registerCrud(resource,path){const d=descriptors[resource];
- app.get(`/api/${path}`,auth.authenticate,auth.authorize(d.read),async(req,res,next)=>{try{const list=await crud.list(resource,{limit:Math.min(200,Math.max(1,+req.query.limit||100)),offset:Math.max(0,+req.query.offset||0)});if(resource==='usuarios')return res.json(list.map(authC.safe));if(resource==='apuestas'&&req.user.perfil==='APOSTADOR')return res.json(await query('SELECT * FROM apuestas WHERE id_usuario=$1 ORDER BY fecha_creacion DESC LIMIT $2 OFFSET $3',[req.user.id_usuario,Math.min(200,+req.query.limit||100),Math.max(0,+req.query.offset||0)]).then(r=>r.rows));if(resource==='detalles'&&req.user.perfil==='APOSTADOR')return res.json(await query('SELECT d.* FROM detalle_apuestas d JOIN apuestas a USING(id_apuesta) WHERE a.id_usuario=$1 ORDER BY d.id_detalle LIMIT $2 OFFSET $3',[req.user.id_usuario,Math.min(200,+req.query.limit||100),Math.max(0,+req.query.offset||0)]).then(r=>r.rows));res.json(list);}catch(e){next(e);}});
+ 
+    app.get(`/api/${path}`, auth.authenticate, auth.authorize(d.read), async (req, res, next) => {
+        try {
+            const rawLimit = req.query.limit;
+            const rawOffset = req.query.offset;
+
+            const limit = rawLimit === undefined ? 100 : Number(rawLimit);
+            const offset = rawOffset === undefined ? 0 : Number(rawOffset);
+
+            if (
+                (rawLimit !== undefined &&
+                    (typeof rawLimit !== 'string' || !/^\d+$/.test(rawLimit))) ||
+                !Number.isSafeInteger(limit) ||
+                limit < 1 ||
+                limit > 200
+            ) {
+                return res.status(400).json({
+                    error: 'limit debe ser un número entero entre 1 y 200'
+                });
+            }
+
+            if (
+                (rawOffset !== undefined &&
+                    (typeof rawOffset !== 'string' || !/^\d+$/.test(rawOffset))) ||
+                !Number.isSafeInteger(offset) ||
+                offset < 0
+            ) {
+                return res.status(400).json({
+                    error: 'offset debe ser un número entero no negativo'
+                });
+            }
+
+            const list = await crud.list(resource, { limit, offset });
+
+            if (resource === 'usuarios') {
+                return res.json(list.map(authC.safe));
+            }
+
+            if (resource === 'apuestas' && req.user.perfil === 'APOSTADOR') {
+                return res.json(await query(
+                    'SELECT * FROM apuestas WHERE id_usuario=$1 ORDER BY fecha_creacion DESC LIMIT $2 OFFSET $3',
+                    [req.user.id_usuario, limit, offset]
+                ).then(r => r.rows));
+            }
+
+            if (resource === 'detalles' && req.user.perfil === 'APOSTADOR') {
+                return res.json(await query(
+                    'SELECT d.* FROM detalle_apuestas d JOIN apuestas a USING(id_apuesta) WHERE a.id_usuario=$1 ORDER BY d.id_detalle LIMIT $2 OFFSET $3',
+                    [req.user.id_usuario, limit, offset]
+                ).then(r => r.rows));
+            }
+
+            res.json(list);
+        } catch (e) {
+            next(e);
+        }
+    });
  app.get(`/api/${path}/:id`,auth.authenticate,auth.authorize(d.read),async(req,res,next)=>{try{let row=await crud.get(resource,req.params.id);if(resource==='apuestas'&&req.user.perfil==='APOSTADOR'&&String(row?.id_usuario)!==String(req.user.id_usuario))return res.sendStatus(404);if(resource==='detalles'&&req.user.perfil==='APOSTADOR'){const owner=await query('SELECT id_usuario FROM apuestas WHERE id_apuesta=$1',[row?.id_apuesta]);if(String(owner.rows[0]?.id_usuario)!==String(req.user.id_usuario))return res.sendStatus(404);}if(resource==='usuarios'&&row&&req.user.perfil!=='ADMIN'&&String(row.id_usuario)!==String(req.user.id_usuario))return res.sendStatus(404);if(resource==='usuarios')row=authC.safe(row);res.json(row||{error:'Registro no encontrado'});}catch(e){next(e);}});
  app.post(`/api/${path}`,auth.authenticate,auth.authorize(d.write),async(req,res,next)=>{try{if(resource==='apuestas'){const row=await betting.createDraft(req.user.id_usuario,req.body);return res.status(201).json(row);}if(resource==='detalles')return res.status(201).json(await betting.mutateDetail(req.user.id_usuario,req.user.perfil,null,req.body,'create'));const data=fields(resource,req.body,['id_usuario','clave_hash','creado_en','actualizado_en']);
  if (resource === 'eventos') {

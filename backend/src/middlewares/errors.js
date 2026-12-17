@@ -15,6 +15,10 @@ function errors(err, req, res, next) {
     return next(err);
   }
   const status = resolveStatus(err);
-  res.status(status).json({ error: status === 500 ? 'Error interno del servidor' : err.message, ...(process.env.NODE_ENV === 'development' && status === 500 ? { detail: err.message } : {}) });
+  res.status(status).json({
+    error: status >= 500
+        ? 'Error interno del servidor'
+        : err.message
+  });
 }
 module.exports = { notFound, errors };
