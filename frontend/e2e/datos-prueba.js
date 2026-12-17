@@ -1,21 +1,31 @@
-import { type Page } from '@playwright/test';
+const { test: base, expect } = require('@playwright/test');
 
-export type Role = 'ADMIN' | 'GESTOR' | 'APOSTADOR';
-export const demoEvent = {
+// Shared checks keep every module free of uncaught errors and broken UTF-8 text.
+const test = base.extend({
+  pageGuards: [async ({ page }, use) => {
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await use();
+    expect(errors, 'sin excepciones JavaScript no controladas').toEqual([]);
+    expect(await page.locator('body').innerText(), 'texto sin caracteres de reemplazo por errores UTF-8').not.toContain('\uFFFD');
+  }, { auto: true }],
+});
+
+const demoEvent = {
   id_evento: 7, deporte: 'Fútbol', competencia: 'Liga de prueba', equipo_local: 'Aurora FC',
   equipo_visitante: 'Atlético Norte', fecha_inicio: '2026-12-20T19:00:00Z',
   cuota_local: '1.85', cuota_empate: '3.20', cuota_visitante: '4.10', estado: 'PROGRAMADO',
   marcador_local: null, marcador_visitante: null, resultado: null,
 };
 
-export async function mockApi(page: Page, role: Role = 'APOSTADOR') {
+async function mockApi(page, role = 'APOSTADOR') {
   const user = { id_usuario: 11, nombre: 'Alex Prueba', correo: 'alex@example.test', perfil: role,
     opciones_menu: [], saldo_virtual: '1000.00', activo: true };
   const token = `${btoa(JSON.stringify({ alg: 'HS256', typ: 'JWT' }))}.${btoa(JSON.stringify({ id_usuario: 11, perfil: role, exp: Math.floor(Date.now() / 1000) + 3600 }))}.test-signature`;
-  const bets: Record<string, unknown>[] = [];
-  const details: Record<string, unknown>[] = [];
-  const writes: { method: string; path: string; body: Record<string, unknown> }[] = [];
-  const errors = new Map<string, number>();
+  const bets = [];
+  const details = [];
+  const writes = [];
+  const errors = new Map();
   await page.route('**/socket.io/**', route => route.fulfill({ status: 400, body: 'Socket disabled in mocked E2E' }));
   await page.route('**/api/**', async route => {
     const req = route.request();
@@ -23,7 +33,7 @@ export async function mockApi(page: Page, role: Role = 'APOSTADOR') {
     const path = url.pathname.replace(/^\/api/, '');
     const method = req.method();
     const body = req.postDataJSON() || {};
-    const json = (data: unknown, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(data) });
+    const json = (data, status = 200) => route.fulfill({ status, contentType: 'application/json', body: JSON.stringify(data) });
     if (method === 'OPTIONS') return json({});
     if (errors.has(path)) return json({ error: 'Error de prueba: vuelve a intentarlo' }, errors.get(path));
     if (method !== 'GET') writes.push({ method, path, body });
@@ -73,3 +83,13 @@ export async function mockApi(page: Page, role: Role = 'APOSTADOR') {
   });
   return { user, token, bets, writes, errors };
 }
+
+async function session(page, role = 'APOSTADOR') {
+  const api = await mockApi(page, role);
+  await page.addInitScript(token => sessionStorage.setItem('warebet-session', token), api.token);
+  return api;
+}
+
+
+module.exports = { test, expect, mockApi, session, demoEvent };
+

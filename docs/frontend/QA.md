@@ -12,7 +12,7 @@ Se reprodujo que el botón de ADMIN quedaba fuera del viewport en escritorio 128
 
 Las dos nuevas pruebas de regresión fallaron antes de la corrección y aprobaron después. También aprobó la prueba original de login/logout (3/3 casos seleccionados). Una comprobación adicional con la cuenta ADMIN real confirmó la redirección a `/login` y la eliminación del token de sessionStorage. No se modificó ningún registro de Neon.
 
-Las pruebas de `frontend/e2e/` utilizan Playwright y Chromium. Todas las solicitudes `/api/**` se interceptan y se resuelven con datos en memoria. Ningún registro de Neon se crea, modifica ni elimina durante estas pruebas.
+Las pruebas de `frontend/e2e/` utilizan Playwright, Microsoft Edge y Firefox. Todas las solicitudes `/api/**` se interceptan y se resuelven con datos en memoria. Ningún registro de Neon se crea, modifica ni elimina durante estas pruebas.
 
 ## Ejecución
 
