@@ -26,9 +26,12 @@
       "src/app.js",
       "src/controllers/authController.js",
       "src/services/bettingService.js",
+      "src/services/passwordRecovery.js",
+      "src/services/recoveryMailer.js",
       "src/repositories/crudRepository.js",
       "src/middlewares/auth.js",
       "src/middlewares/errors.js",
+      "src/routes/passwordRecovery.js",
       "src/utils/sql.js",
       "src/config/permissions.js"
     ]
