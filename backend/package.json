@@ -10,6 +10,8 @@
     "test": "jest --runInBand --coverage",
     "test:all": "npm test && npm run test:unit",
     "test:unit": "node --test tests/unit.test.js",
+    "test:performance": "node performance/run.js",
+    "test:concurrency": "node performance/run.js --check --strict",
     "test:usuarios": "jest --runInBand --runTestsByPath tests/usuarios_validacion.test.js",
     "test:eventos": "jest --runInBand --runTestsByPath tests/eventos_deportivos.responsable2.test.js",
     "test:apuestas": "jest --runInBand --runTestsByPath tests/apuestas.responsable3.test.js --coverage",
