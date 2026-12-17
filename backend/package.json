@@ -8,8 +8,8 @@
     "dev": "node --watch src/server.js",
     "create-admin": "node scripts/create-admin.js",
     "test": "jest --runInBand --coverage",
-    "test:all": "npm test && npm run test:unit",
-    "test:unit": "node --test tests/unit.test.js",
+    "test:all": "jest --runInBand --coverage",
+    "test:unit": "jest --runInBand --runTestsByPath tests/unit.test.js",
     "test:usuarios": "jest --runInBand --runTestsByPath tests/usuarios_validacion.test.js",
     "test:eventos": "jest --runInBand --runTestsByPath tests/eventos_deportivos.responsable2.test.js",
     "test:apuestas": "jest --runInBand --runTestsByPath tests/apuestas.responsable3.test.js --coverage",
@@ -19,8 +19,7 @@
   },
   "jest": {
     "testPathIgnorePatterns": [
-      "/node_modules/",
-      "tests/unit.test.js"
+      "/node_modules/"
     ],
     "collectCoverageFrom": [
       "src/app.js",
