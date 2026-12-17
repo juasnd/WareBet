@@ -95,6 +95,19 @@ test('consulta eventos con sesión válida y conserva diseño de escritorio', as
   await page.screenshot({ path: path.resolve('../docs/evidence/frontend/eventos-desktop.png'), fullPage: true });
 });
 
+test('selecciona y retira una cuota sin crear una apuesta', async ({ page }) => {
+  const api = await session(page);
+  await page.goto('/eventos');
+  const local = page.getByRole('button', { name: /Aurora FC contra Atlético Norte: LOCAL/ });
+  await local.click();
+  await expect(local).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.getByText('Apuesta simple')).toBeVisible();
+  await page.getByRole('button', { name: 'Quitar Aurora FC' }).click();
+  await expect(local).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.getByText('Todo empieza con una selección.')).toBeVisible();
+  expect(api.writes).toHaveLength(0);
+});
+
 test('APOSTADOR no puede abrir administración de usuarios por URL', async ({ page }) => {
   await session(page);
   await page.goto('/usuarios');
@@ -132,6 +145,23 @@ test('ADMIN crea usuario y conserva el rol enviado al servidor', async ({ page }
   await dialog.getByRole('button', { name: 'Guardar cambios' }).click();
   await expect(dialog).toHaveCount(0);
   expect(api.writes.some(write => write.method === 'POST' && write.path === '/usuarios' && write.body.perfil === 'GESTOR')).toBeTruthy();
+});
+
+test('ADMIN edita y elimina un usuario desde la tabla', async ({ page }) => {
+  const api = await session(page, 'ADMIN');
+  await page.goto('/usuarios');
+  const row = page.locator('tr').filter({ hasText: 'alex@example.test' });
+  await row.getByRole('button', { name: 'Editar' }).click();
+  const edit = page.getByRole('dialog');
+  await edit.getByLabel('Nombre').fill('Alex Editado');
+  await edit.getByRole('button', { name: 'Guardar cambios' }).click();
+  await expect(edit).toHaveCount(0);
+  expect(api.writes.some(write => write.method === 'PATCH' && write.path === '/usuarios/11' && write.body.nombre === 'Alex Editado')).toBeTruthy();
+  await page.locator('tr').filter({ hasText: 'alex@example.test' }).getByRole('button', { name: 'Eliminar' }).click();
+  const deletion = page.getByRole('dialog');
+  await deletion.getByRole('button', { name: 'Eliminar usuario' }).click();
+  await expect(deletion).toHaveCount(0);
+  expect(api.writes.some(write => write.method === 'DELETE' && write.path === '/usuarios/11')).toBeTruthy();
 });
 
 test('perfil modifica solo nombre y cambia contraseña mediante contratos separados', async ({ page }) => {
@@ -208,6 +238,26 @@ test('crea borrador y confirma con PATCH confirmar sin tocar Neon', async ({ pag
   expect(api.writes.some(write => write.method === 'PATCH' && write.path === '/apuestas/23' && write.body.confirmar === true)).toBeTruthy();
 });
 
+test('edita y elimina un borrador desde Mis apuestas', async ({ page }) => {
+  const api = await session(page);
+  await page.goto('/eventos');
+  await page.getByRole('button', { name: /Aurora FC contra Atlético Norte: LOCAL/ }).click();
+  await page.getByLabel('Créditos a apostar').fill('25');
+  await page.getByRole('button', { name: 'Crear borrador', exact: true }).click();
+  await page.goto('/apuestas');
+  await page.getByRole('button', { name: 'Editar', exact: true }).click();
+  const edit = page.getByRole('dialog');
+  await edit.getByLabel('Monto').fill('30');
+  await edit.getByRole('button', { name: 'Guardar monto' }).click();
+  await expect(edit).toHaveCount(0);
+  expect(api.writes.some(write => write.method === 'PATCH' && write.path === '/apuestas/23' && write.body.monto === 30)).toBeTruthy();
+  await page.getByRole('button', { name: 'Eliminar', exact: true }).click();
+  const deletion = page.getByRole('dialog');
+  await deletion.getByRole('button', { name: 'Eliminar borrador' }).click();
+  await expect(deletion).toHaveCount(0);
+  expect(api.writes.some(write => write.method === 'DELETE' && write.path === '/apuestas/23')).toBeTruthy();
+});
+
 test('GESTOR crea evento con los campos y métodos soportados', async ({ page }) => {
   const api = await session(page, 'GESTOR');
   await page.goto('/eventos');
@@ -226,6 +276,22 @@ test('GESTOR crea evento con los campos y métodos soportados', async ({ page })
   expect(api.writes.some(write => write.method === 'POST' && write.path === '/eventos' && write.body.cuota_local === 1.85)).toBeTruthy();
 });
 
+test('GESTOR edita y elimina un evento desde la vista de gestión', async ({ page }) => {
+  const api = await session(page, 'GESTOR');
+  await page.goto('/eventos');
+  await page.getByRole('button', { name: 'Editar' }).click();
+  const edit = page.getByRole('dialog');
+  await edit.getByLabel('Cuota local').fill('2.1');
+  await edit.getByRole('button', { name: 'Guardar cambios' }).click();
+  await expect(edit).toHaveCount(0);
+  expect(api.writes.some(write => write.method === 'PATCH' && write.path === '/eventos/7' && write.body.cuota_local === 2.1)).toBeTruthy();
+  await page.getByRole('button', { name: 'Eliminar' }).click();
+  const deletion = page.getByRole('dialog');
+  await deletion.getByRole('button', { name: 'Eliminar evento' }).click();
+  await expect(deletion).toHaveCount(0);
+  expect(api.writes.some(write => write.method === 'DELETE' && write.path === '/eventos/7')).toBeTruthy();
+});
+
 test('APOSTADOR añade detalle usando IDs y selección sin enviar cuota calculada', async ({ page }) => {
   const api = await session(page);
   await page.goto('/detalles');
@@ -237,6 +303,35 @@ test('APOSTADOR añade detalle usando IDs y selección sin enviar cuota calculad
   await dialog.getByRole('button', { name: 'Guardar cambios' }).click();
   await expect(dialog).toHaveCount(0);
   expect(api.writes.find(write => write.method === 'POST' && write.path === '/detalles')?.body).toEqual({ id_apuesta: 23, id_evento: 7, seleccion: 'LOCAL' });
+});
+
+test('consulta, edita y elimina un detalle de apuesta', async ({ page }) => {
+  const api = await session(page);
+  await page.goto('/eventos');
+  await page.getByRole('button', { name: /Aurora FC contra Atlético Norte: LOCAL/ }).click();
+  await page.getByLabel('Créditos a apostar').fill('25');
+  await page.getByRole('button', { name: 'Crear borrador', exact: true }).click();
+  await page.goto('/detalles');
+  await page.getByRole('button', { name: 'Añadir detalle', exact: true }).click();
+  let dialog = page.getByRole('dialog');
+  await dialog.getByLabel('ID de apuesta').fill('23');
+  await dialog.getByLabel('ID de evento').fill('7');
+  await dialog.getByLabel('Selección').selectOption('LOCAL');
+  await dialog.getByRole('button', { name: 'Guardar cambios' }).click();
+  await expect(dialog).toHaveCount(0);
+  const row = page.locator('tr').filter({ hasText: '#31' });
+  await row.getByRole('button', { name: 'Editar' }).click();
+  dialog = page.getByRole('dialog');
+  await dialog.getByLabel('ID de evento').fill('8');
+  await dialog.getByLabel('Selección').selectOption('VISITANTE');
+  await dialog.getByRole('button', { name: 'Guardar cambios' }).click();
+  await expect(dialog).toHaveCount(0);
+  expect(api.writes.some(write => write.method === 'PATCH' && write.path === '/detalles/31' && write.body.id_evento === 8 && write.body.seleccion === 'VISITANTE')).toBeTruthy();
+  await page.locator('tr').filter({ hasText: '#31' }).getByRole('button', { name: 'Eliminar' }).click();
+  dialog = page.getByRole('dialog');
+  await dialog.getByRole('button', { name: 'Eliminar selección' }).click();
+  await expect(dialog).toHaveCount(0);
+  expect(api.writes.some(write => write.method === 'DELETE' && write.path === '/detalles/31')).toBeTruthy();
 });
 
 test('diálogo administrativo se cierra con Escape sin enviar escrituras', async ({ page }) => {
@@ -318,4 +413,25 @@ test('recuperación informa SMTP sin configurar sin simular envío',async({page}
 test('código inválido permite reintentar sin cambiar contraseña',async({page})=>{
  await mockApi(page);await page.route('**/api/auth/recovery/request',route=>route.fulfill({status:202,json:{message:'Revisa el correo.'}}));await page.route('**/api/auth/recovery/verify',route=>route.fulfill({status:400,json:{error:'El código es inválido o ha caducado.'}}));
  await page.goto('/recuperar');await page.getByLabel('Correo electrónico').fill('test@example.test');await page.getByRole('button',{name:'Enviar código',exact:true}).click();await page.getByLabel('Código de seis dígitos').fill('123456');await page.getByRole('button',{name:'Verificar código'}).click();await expect(page.getByRole('alert')).toContainText('inválido');await expect(page.getByRole('heading',{name:'Revisa tu correo.'})).toBeVisible();
+});
+
+test('recuperación valida el correo antes de llamar a la API', async ({ page }) => {
+  await mockApi(page);
+  let calls = 0;
+  await page.route('**/api/auth/recovery/request', async route => {
+    calls++;
+    await route.fulfill({ json: { message: 'No debería enviarse.' } });
+  });
+  await page.goto('/recuperar');
+  await page.getByLabel('Correo electrónico').fill('correo-invalido');
+  await page.getByRole('button', { name: 'Enviar código', exact: true }).click();
+  await expect(page.getByText('Introduce un correo válido.')).toBeVisible();
+  expect(calls).toBe(0);
+});
+
+test('muestra la página de ruta inexistente', async ({ page }) => {
+  await session(page);
+  await page.goto('/ruta-que-no-existe');
+  await expect(page.getByRole('heading', { name: 'Página no encontrada' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Volver al inicio' })).toBeVisible();
 });

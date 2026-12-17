@@ -19,9 +19,10 @@ Las pruebas de `frontend/e2e/` utilizan Playwright y Chromium. Todas las solicit
 ```bash
 cd frontend
 npm run test:e2e
+npm run show-report
 ```
 
-La configuración inicia Vite si no existe un servidor en `127.0.0.1:5173`. Puede reutilizar el frontend iniciado con el lanzador raíz. Las trazas e imágenes de fallo se generan en `frontend/test-results/`; el informe interactivo queda en `frontend/playwright-report/`.
+La configuración inicia Vite si no existe un servidor en `127.0.0.1:5173`. Puede reutilizar el frontend iniciado con el lanzador raíz. Cada prueba genera una captura y una traza completa con su línea de tiempo en `frontend/test-results/`; el informe interactivo queda en `frontend/playwright-report/`.
 
 ## Alcance
 
@@ -45,7 +46,7 @@ El transporte Socket.IO se bloquea durante la suite simulada. Su conexión y la 
 
 ## Resultado ejecutado
 
-El 13 de diciembre de 2026 se ejecutó la suite final de **23 pruebas en Chromium: 23 aprobadas, 0 fallidas**, en aproximadamente 1,1 minutos. Se verificó también que ninguna página emitiera una excepción JavaScript no controlada durante los casos y que el texto visible no contuviera caracteres de reemplazo por errores UTF-8.
+El 16 de diciembre de 2026 se ejecutó la suite final en **Microsoft Edge y Firefox: 72 pruebas aprobadas, 0 fallidas** —36 por navegador— en aproximadamente 3,6 minutos. Además de los flujos existentes, se verificaron la selección y retiro de cuotas, las operaciones de edición y eliminación de usuarios, eventos, borradores y detalles de apuestas, la validación del correo de recuperación y la ruta inexistente. Se comprobó también que ninguna página emitiera una excepción JavaScript no controlada durante los casos y que el texto visible no contuviera caracteres de reemplazo por errores UTF-8.
 
 La primera ejecución se interrumpió para corregir un selector de prueba demasiado estricto: la etiqueta de contraseña incluía el indicador de campo obligatorio. Una iteración posterior ajustó selectores para distinguir el nuevo toast global de los mensajes de formulario. La prueba de teclado detectó que los diálogos programáticos no devolvían el foco; se corrigió el componente y se verificó su comportamiento en la suite final. Se corrigió también un carácter UTF-8 inválido del toast.
 

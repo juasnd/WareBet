@@ -13,6 +13,7 @@ export async function mockApi(page: Page, role: Role = 'APOSTADOR') {
     opciones_menu: [], saldo_virtual: '1000.00', activo: true };
   const token = `${btoa(JSON.stringify({ alg: 'HS256', typ: 'JWT' }))}.${btoa(JSON.stringify({ id_usuario: 11, perfil: role, exp: Math.floor(Date.now() / 1000) + 3600 }))}.test-signature`;
   const bets: Record<string, unknown>[] = [];
+  const details: Record<string, unknown>[] = [];
   const writes: { method: string; path: string; body: Record<string, unknown> }[] = [];
   const errors = new Map<string, number>();
   await page.route('**/socket.io/**', route => route.fulfill({ status: 400, body: 'Socket disabled in mocked E2E' }));
@@ -51,8 +52,23 @@ export async function mockApi(page: Page, role: Role = 'APOSTADOR') {
       if (body.confirmar) bet.estado = 'PENDIENTE';
       return json(Object.assign(bet, body));
     }
-    if (path === '/detalles') return json(method === 'GET' ? [] : { id_detalle: 31, ...body }, method === 'POST' ? 201 : 200);
-    if (/^\/detalles\/\d+$/.test(path)) return json({ id_detalle: 31, ...body });
+    if (path === '/detalles' && method === 'GET') return json(details);
+    if (path === '/detalles' && method === 'POST') {
+      const detail = { id_detalle: 31, id_apuesta: body.id_apuesta, id_evento: body.id_evento, seleccion: body.seleccion, cuota_fijada: '1.85', estado: 'PENDIENTE' };
+      details.push(detail);
+      return json(detail, 201);
+    }
+    if (/^\/detalles\/\d+$/.test(path)) {
+      const id = Number(path.split('/').pop());
+      const detail = details.find(item => Number(item.id_detalle) === id) || { id_detalle: id };
+      if (method === 'DELETE') {
+        const index = details.indexOf(detail);
+        if (index >= 0) details.splice(index, 1);
+        return json(detail);
+      }
+      Object.assign(detail, body);
+      return json(detail);
+    }
     return json({ error: `Endpoint no simulado: ${method} ${path}` }, 404);
   });
   return { user, token, bets, writes, errors };
