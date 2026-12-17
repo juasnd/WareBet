@@ -1,0 +1,37 @@
+{
+  "confirmacion_repetida": {
+    "aceptadas": 1,
+    "conflictos": 19,
+    "saldo": 900
+  },
+  "liquidacion_repetida": {
+    "cierres": 10,
+    "procesadas": 1,
+    "estado": "GANADA",
+    "detalle": "ACERTADA",
+    "saldo": 1100
+  },
+  "saldo_compartido": {
+    "aceptadas": 3,
+    "conflictos": 7,
+    "saldo": 100
+  },
+  "cambios_de_cuota": {
+    "cambios": 12,
+    "borradores": 12,
+    "coherentes": 12,
+    "cuotas": [
+      10,
+      12,
+      13,
+      14
+    ]
+  },
+  "confirmar_tras_cancelacion": {
+    "intentos": 10,
+    "aceptadas": 1,
+    "estado": "PENDIENTE",
+    "saldo": 950,
+    "conforme": false
+  }
+}
