@@ -58,11 +58,12 @@ describe('RecoveryMailer - configuración y envío', () => {
     expect(mailer.configured()).toBe(true);
   });
 
-  test('sendCode crea el transporte con los datos del entorno y envía el código', async () => {
+  test('sendCode crea el transporte con el puerto por defecto cuando SMTP_PORT falta y envía el código', async () => {
+    process.env.SMTP_PORT = ''; // sin puerto: Number('') cae al default 587
     await mailer.sendCode('destino@example.test', '987654');
     const opciones = nodemailer.createTransport.mock.calls[0][0];
     expect(opciones.host).toBe('smtp.test');
-    expect(opciones.port).toBe(587);
+    expect(opciones.port).toBe(587); 
     expect(opciones.secure).toBe(false);
     expect(opciones.requireTLS).toBe(true);
     expect(opciones.auth).toEqual({ user: 'api@warebet.test', pass: 'secreto-de-prueba' });
